@@ -1,0 +1,73 @@
+## Online Console
+
+- Xterm.js
+- JQuery terminal
+
+
+
+## Maven
+
+[What are Best Practices for Maven Modules Naming?](https://stackoverflow.com/questions/3509690/what-are-best-practices-for-maven-modules-naming)
+
+[maven多个子项目、父项目之间的引用问题](https://www.cnblogs.com/alice-cj/p/11442228.html)
+
+[IDEA多module项目maven依赖的一些说明](https://segmentfault.com/a/1190000016778269)
+
+**Guide to naming conventions on groupId, artifactId, and version** 
+
+- https://maven.apache.org/guides/mini/guide-naming-conventions.html
+
+**Maven 多模块管理**
+
+-  https://juejin.im/post/5da80629e51d4524a4307641
+
+## Java
+
+- Function接口(Java8): https://www.jianshu.com/p/2aa64399b45d
+
+- default关键字(Java8): https://www.cnblogs.com/LionheartCGJ/p/8466352.html
+
+- Optional类(Java8): 
+
+  - https://www.jdon.com/52008
+  - https://www.runoob.com/java/java8-optional-class.html
+
+- var关键字(Java10): https://www.cnblogs.com/feichen-2018/p/8650216.html
+
+- 范型
+
+  - https://www.cnblogs.com/zhima-hu/p/7352555.html
+  - https://blog.csdn.net/li_xunhuan/article/details/98657521
+
+- 反射机制
+
+  - https://stackoverflow.com/questions/46393863/what-to-use-instead-of-class-newinstance
+
+  
+
+https://stuff.mit.edu/afs/athena/software/antlr_v4.5/code/listeners/
+
+## Github
+
+GitHub 上 readme 中那些好看的徽章是怎么生成的？
+
+- https://www.zhihu.com/question/315050421/answer/633736264
+
+- https://shields.io/
+
+## Junit
+
+异常测试: https://howtodoinjava.com/junit5/expected-exception-example/
+
+官网: https://junit.org/junit5
+
+## Built in Function
+
+如何给语言添加IO功能
+
+\-  [Adding a function call in my IR code in llvm](https://stackoverflow.com/questions/28168815/adding-a-function-call-in-my-ir-code-in-llvm) 
+
+\-  [llvm - How to implement print function in my language?](https://stackoverflow.com/questions/35526075/llvm-how-to-implement-print-function-in-my-language) 
+
+\-  [How To Call @printf in LLVM through the module builder system](https://stackoverflow.com/questions/30234027/how-to-call-printf-in-llvm-through-the-module-builder-system) 
+
