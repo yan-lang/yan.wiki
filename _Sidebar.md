@@ -1,15 +1,15 @@
 **Project Management**
 
-- [Roadmap]()
-- [Iteration Plans]()
+- [[Roadmap]]
+- [[Iteration Plans]]
 
 **Design Notes**
 
 - [[high-level-design]]
-- [Error System](design-note/error-system.md)
-- [Interpreter](design-note/interpreter.md)
+- [[Error System]]
+- [[Interpreter]]
 
 **Others**
 
-- [Reference](misc/reference.md)
+- [[Reference]]
 
