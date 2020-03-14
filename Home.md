@@ -1,3 +1,1 @@
-# Welcome
-
-Welcome to the yan wiki!
+**Welcome** to the yan wiki!
