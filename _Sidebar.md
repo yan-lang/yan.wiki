@@ -1,4 +1,4 @@
-**Project Mangagement**
+**Project Management**
 
 - Roadmap
 - Iteration Plans
