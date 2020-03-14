@@ -5,7 +5,7 @@
 
 **Design Notes**
 
-- [[high-level-design]]
+- [[High Level Design]]
 - [[Error System]]
 - [[Interpreter]]
 
