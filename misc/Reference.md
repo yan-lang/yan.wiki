@@ -21,6 +21,12 @@
 
 -  https://juejin.im/post/5da80629e51d4524a4307641
 
+**Junit enable preview**
+
+https://issues.apache.org/jira/browse/SUREFIRE-1652?focusedCommentId=16822409&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-16822409
+
+https://docs.alfresco.com/5.1/tasks/alfresco-sdk-install-maven-opts.html
+
 ## Java
 
 - Function接口(Java8): https://www.jianshu.com/p/2aa64399b45d
@@ -71,3 +77,10 @@ GitHub 上 readme 中那些好看的徽章是怎么生成的？
 
 \-  [How To Call @printf in LLVM through the module builder system](https://stackoverflow.com/questions/30234027/how-to-call-printf-in-llvm-through-the-module-builder-system) 
 
+## XML
+
+https://blog.csdn.net/sayyy/article/details/81937713
+
+## Picocli
+
+https://picocli.info/picocli-programmatic-api.html
