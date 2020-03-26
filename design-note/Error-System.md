@@ -122,5 +122,8 @@ var a
 error: repl.swift:8:1: error: use of unresolved identifier 'b'
 b
 ^
+error: repl.swift:3:10: error: cannot convert value of type 'Int' to expected argument type 'Bool'
+var a = !09
+         ^~
 ```
 

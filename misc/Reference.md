@@ -53,6 +53,9 @@ https://docs.alfresco.com/5.1/tasks/alfresco-sdk-install-maven-opts.html
 
 https://stuff.mit.edu/afs/athena/software/antlr_v4.5/code/listeners/
 
+- **Annotation**: https://juejin.im/entry/5b286169e51d4558de5bcd80
+- **AOT静态编译**：https://docs.oracle.com/en/java/javase/13/docs/specs/man/jaotc.html
+
 ## Github
 
 GitHub 上 readme 中那些好看的徽章是怎么生成的？
@@ -81,6 +84,36 @@ GitHub 上 readme 中那些好看的徽章是怎么生成的？
 
 https://blog.csdn.net/sayyy/article/details/81937713
 
+https://x-stream.github.io/index.html
+
+**read XML into python object**： https://untangle.readthedocs.io/en/latest/
+
 ## Picocli
 
 https://picocli.info/picocli-programmatic-api.html
+
+## Visitor Pattern
+
+使用反射: http://surguy.net/articles/visitor-with-reflection.xml
+
+Visitor Pattern Versus Multimethods: http://nice.sourceforge.net/visitor.html
+
+C++版的反射: https://foonathan.net/2017/12/visitors/
+
+https://saumitra.me/blog/antlr4-visitor-vs-listener-pattern/
+
+## 相关项目
+
+伯克利：http://www-inst.eecs.berkeley.edu/~cs164/sp19/
+
+## BNF
+
+https://github.com/alecthomas/chroma/blob/master/README.md
+
+https://github.com/github/linguist/issues/3075
+
+[https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form#Examples](https://en.wikipedia.org/wiki/Extended_Backus–Naur_form#Examples)
+
+https://www.w3.org/TR/xml/#sec-notation
+
+https://github.com/scala/scala/blob/f5d2651cc3f94f70b03b73e874c09a0fcbc308d9/spec/10-xml-expressions-and-patterns.md
