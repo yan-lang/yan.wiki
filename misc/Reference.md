@@ -117,3 +117,14 @@ https://github.com/github/linguist/issues/3075
 https://www.w3.org/TR/xml/#sec-notation
 
 https://github.com/scala/scala/blob/f5d2651cc3f94f70b03b73e874c09a0fcbc308d9/spec/10-xml-expressions-and-patterns.md
+
+## SQL
+
+SQLAlchemy ORM教程之三：Relationship: https://blog.csdn.net/u012206617/article/details/94571685
+
+SQLAlchemy ORM教程之一：Create: https://blog.csdn.net/krzover/article/details/70184468
+
+SQLAlchemy ORM教程之二：Query: https://blog.csdn.net/krzover/article/details/70184480
+
+Object Relational Tutorial: https://docs.sqlalchemy.org/en/13/orm/tutorial.html#working-with-related-objects
+
